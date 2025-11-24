@@ -1,0 +1,9 @@
+ipykernel
+openai
+python-dotenv
+pandas
+requests
+lxml
+PyPDF2
+PDFReader
+IPython
